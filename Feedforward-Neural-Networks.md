@@ -10,7 +10,7 @@ The parameters of this dataset are:
 # Neural Network and Notations
 The image below presents the architecture of the neural network that we used here.
 
-![Neural network architecture](https://github.com/mnchapel/machine_learning/blob/master/artificial_neural_networks/feedforward_neural_networks/images/scheme_neural_network.png)
+![Neural network architecture](https://github.com/mnchapel/machine_learning/blob/master/artificial_neural_networks/feedforward_neural_networks/images/scheme_neural_network.jpg)
 
 This network has three layers: the input layer, the output layer and one hidden layer. Each layer contains different number of nodes that are the neurons.
 
@@ -18,7 +18,7 @@ The input layer has 2 nodes because our dataset has 2 features (x and y). The ou
 
 For each node, the superscript number is number of the layer and the subscript number is the number of the node. Thus, <a href="http://www.codecogs.com/eqnedit.php?latex=a^{(2)}_1" target="_blank"><img src="http://latex.codecogs.com/gif.latex?a^{(2)}_1" title="a^{(2)}_1" /></a> is the node 1 in the layer 2.
 
-![Neural network architecture with bias unit](https://github.com/mnchapel/machine_learning/blob/master/artificial_neural_networks/feedforward_neural_networks/images/scheme_neural_network_with_bias_unit.png)
+![Neural network architecture with bias unit](https://github.com/mnchapel/machine_learning/blob/master/artificial_neural_networks/feedforward_neural_networks/images/scheme_neural_network_with_bias_unit.jpg)
 
 The nodes in the second layer are computed with the nodes in the previous layer and with the weights:
 
