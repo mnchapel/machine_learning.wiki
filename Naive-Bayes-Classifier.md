@@ -1,5 +1,3 @@
-The code in this repository is inspired by ... 
-
 # Dataset
 
 # Naive Bayes Probability Model
