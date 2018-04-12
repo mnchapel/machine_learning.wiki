@@ -34,3 +34,6 @@ If we take a look at the Baye's theorem equation, we can see that the evidence t
 The naive Bayes classifier combines the naive Bayes probability model with a decision rule. Here, we use the Maximum A Posteriori (MAP) decision rule which choose the hypothesis that is the most probable. Our Bayes classifier that assigns a class label <a href="http://www.codecogs.com/eqnedit.php?latex=\widehat{y}&space;=&space;C_k" target="_blank"><img src="http://latex.codecogs.com/gif.latex?\widehat{y}&space;=&space;C_k" title="\widehat{y} = C_k" /></a> for some k is as follows:
 
 <a href="http://www.codecogs.com/eqnedit.php?latex=\widehat{y}&space;=&space;argmax_{(k&space;\in&space;1,...,K)}&space;P(C_k)&space;\prod^n_{i=1}&space;P(x_i|C_k)" target="_blank"><img src="http://latex.codecogs.com/gif.latex?\widehat{y}&space;=&space;argmax_{(k&space;\in&space;1,...,K)}&space;P(C_k)&space;\prod^n_{i=1}&space;P(x_i|C_k)" title="\widehat{y} = argmax_{(k \in 1,...,K)} P(C_k) \prod^n_{i=1} P(x_i|C_k)" /></a>
+
+# References
+- https://machinelearningmastery.com/naive-bayes-tutorial-for-machine-learning/
