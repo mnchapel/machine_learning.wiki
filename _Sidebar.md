@@ -5,5 +5,7 @@
   - [Convolutional Neural Networks](https://github.com/mnchapel/machine_learning/wiki/Convolutional-Neural-Networks)
 - **Bayesian**
   - [Naive Bayes Classifier](https://github.com/mnchapel/machine_learning/wiki/Naive-Bayes-Classifier)
+- **Dimensionaly Reduction**
+  - [Principal Component Analysis](https://github.com/mnchapel/machine_learning/wiki/Principal-Component-Analysis)
 - **Regression**
   - Linear Regression with One Variable
